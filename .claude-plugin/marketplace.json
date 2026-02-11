@@ -1,10 +1,10 @@
 {
-  "name": "fetch-spa-marketplace",
+  "name": "kasacchiful-plugins",
   "owner": {
     "name": "kasacchiful"
   },
   "metadata": {
-    "description": "Claude Code plugin marketplace for fetch-spa: a headless browser-based SPA content fetcher.",
+    "description": "Claude Code plugins by kasacchiful.",
     "version": "1.0.0"
   },
   "plugins": [
