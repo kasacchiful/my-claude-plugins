@@ -1,0 +1,11 @@
+{
+  "name": "fetch-spa",
+  "version": "1.0.0",
+  "description": "Fetches rendered content from JavaScript-heavy SPAs (X/Twitter, React apps, etc.) using a headless browser. Use when WebFetch fails on JS-rendered pages.",
+  "author": {
+    "name": "kasacchiful"
+  },
+  "repository": "https://github.com/kasacchiful/my-claude-plugins",
+  "license": "MIT",
+  "keywords": ["spa", "scraper", "headless-browser", "twitter", "shot-scraper"]
+}
